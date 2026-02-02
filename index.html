@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login Page Tailwind</title>
+    <link rel="stylesheet" href="src/output.css" />
+  </head>
+
+  <body class="min-h-fit">
+    <div class="flex min-h-screen w-full">
+      <!-- LEFT SIDE (IMAGE) -->
+      <div class="lg:w-5/12 relative">
+        <img
+          src="./images/Snoopy Smile Giggle Laugh Pattern Postcard.jpg"
+          alt="stripe"
+          class="w-full h-fit object-cover"
+        />
+      </div>
+
+      <!-- RIGHT SIDE (LOGIN FORM) -->
+      <div
+        class="lg:w-7/12 flex items-center justify-center bg-[repeating-linear-gradient(90deg,#fde2e8,#fde2e8_20px,#ffffff_20px,#ffffff_40px)]"
+      >
+        <div class="w-full max-w-4xl">
+          <h1 class="text-5xl font-serif font-bold mb-4">Hi, Welcome !</h1>
+
+          <p class="font-semibold mb-6 underline-offset-1">
+            Log in to your account or
+            <a href="signin_page.html" class="underline underline-offset-1"
+              >sign in if you did'nt have an account yet.</a
+            >
+          </p>
+
+          <!-- Email -->
+          <label class="block text-sm font-medium mb-1"> E-mail Address </label>
+          <input
+            type="email"
+            placeholder="yourname@gmail.com"
+            class="w-full px-4 py-3 rounded-full bg-white/60 focus:outline-none mb-4"
+          />
+
+          <!-- Password -->
+          <label class="block text-sm font-medium mb-1"> Password </label>
+          <input
+            type="password"
+            placeholder="••••••••"
+            class="w-full px-4 py-3 rounded-full bg-white/60 focus:outline-none mb-6"
+          />
+
+          <!-- Button -->
+          <button
+            class="w-full bg-black text-white py-3 rounded-full font-semibold mb-6"
+          >
+            Login
+          </button>
+
+          <!-- Social Login -->
+          <div class="flex gap-4">
+            <button
+              class="bg-pink-700 flex-1 border rounded-full py-3 flex items-center justify-center gap-2"
+            >
+              <img src="./images/google.jpg" class="w-5" />
+              Log in with Google
+            </button>
+
+            <button
+              class="bg-pink-700 flex-1 border rounded-full py-3 flex items-center justify-center gap-2"
+            >
+              <img src="./images/facebook2.jpg" class="w-5" />
+              Log in with Facebook
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

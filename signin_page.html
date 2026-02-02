@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sign In Page</title>
+    <link rel="stylesheet" href="src/output.css" />
+
+    <style>
+      body {
+        font-family: "Times New Roman", serif;
+      }
+    </style>
+  </head>
+
+  <body class="min-h-screen flex">
+    <!-- LEFT FORM -->
+    <div
+      class="w-1/2 flex items-center justify-center bg-pink-100 bg-[linear-gradient(90deg,rgba(255,255,255,.4)_1px,transparent_1px), linear-gradient(rgba(255,255,255,.4)_1px,transparent_1px)] bg-[size:40px_40px]"
+    >
+      <div class="w-3/4">
+        <h1 class="text-6xl font-bold mb-2">Hi, Welcome!</h1>
+        <p class="mb-8 text-gray-700">Create a free account</p>
+
+        <form class="space-y-5 text-sm">
+          <div class="flex gap-4">
+            <input
+              type="text"
+              placeholder="First Name"
+              class="w-1/2 bg-transparent border-b border-black outline-none"
+            />
+
+            <input
+              type="text"
+              placeholder="Last Name"
+              class="w-1/2 bg-transparent border-b border-black outline-none"
+            />
+          </div>
+
+          <input
+            type="email"
+            placeholder="E-mail Address"
+            class="w-full bg-transparent border-b border-black outline-none"
+          />
+
+          <input
+            type="text"
+            placeholder="Birth Date  DD/MM/YYYY"
+            class="w-full bg-transparent border-b border-black outline-none"
+          />
+
+          <input
+            type="text"
+            placeholder="Phone Number  +62 xxxxxxxx"
+            class="w-full bg-transparent border-b border-black outline-none"
+          />
+
+          <input
+            type="password"
+            placeholder="Password"
+            class="w-full bg-transparent border-b border-black outline-none"
+          />
+
+          <input
+            type="password"
+            placeholder="Confirm Password"
+            class="w-full bg-transparent border-b border-black outline-none"
+          />
+
+        <button
+          type="submit"
+          class="w-full bg-black text-white py-2 rounded-full mt-4"
+        >
+          Sign In
+        </button>
+
+        <p class="font-semibold mb-6 underline-offset-1">
+            <a href="index.html" class="underline underline-offset-1"
+              >Or login if you're already have an account.</a
+            >
+          </p>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE (IMAGE) -->
+    <div class="w-1/2">
+      <img
+        src="./images/Snoopy Smile Giggle Laugh Pattern Postcard.jpg"
+        alt="stripe"
+        class="w-full h-full object-cover"
+      />
+    </div>
+  </body>
+</html>
